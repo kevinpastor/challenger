@@ -9,6 +9,58 @@ A 35-key gaming keypad powered by ZMK.
 - nice!view display
 - Hotswap sockets
 
+## Layout
+
+Three layers, switched by holding a thumb key: `L_1` (right thumb key) for the mirrored right-hand side of QWERTY, `L_2` (left thumb key) for the function row, arrows and system keys. Blank cells on L1/L2 are transparent and fall through to the layer below; the blank pinky key on L0 is intentionally unbound. `PER` is the Period key. On the bottom row, the gap (4th square) and the trailing empty space have no bottom border, and the trailing space has no right border.
+
+### L0 — Default
+
+```
+      +-----+-----+-----+-----+-----+-----+-----+
+      |ESC  |1    |2    |3    |4    |5    |6    |
+      +-----+-----+-----+-----+-----+-----+-----+
+      |     |Q    |W    |E    |R    |T    |7    |
+      +-----+-----+-----+-----+-----+-----+-----+
+      |TAB  |A    |S    |D    |F    |G    |8    |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|ENTER|SHIFT|Z    |X    |C    |V    |B    |9    |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|BSPC |CTRL |ALT  |     |L_2  |L_1  |SPACE|
++-----+-----+-----+     +-----+-----+-----+
+```
+
+### L1 — Alpha (hold thumb `L_1`)
+
+```
+      +-----+-----+-----+-----+-----+-----+-----+
+      |GRAVE|     |     |     |     |     |     |
+      +-----+-----+-----+-----+-----+-----+-----+
+      |[    |P    |O    |I    |U    |Y    |=    |
+      +-----+-----+-----+-----+-----+-----+-----+
+      |]    |SEMI |L    |K    |J    |H    |-    |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|'    |\    |SLASH|PER  |COMMA|M    |N    |0    |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|DEL  |     |     |     |     |L_1  |     |
++-----+-----+-----+     +-----+-----+-----+
+```
+
+### L2 — Function/arrows (hold thumb `L_2`)
+
+```
+      +-----+-----+-----+-----+-----+-----+-----+
+      |     |F1   |F2   |F3   |F4   |F5   |F6   |
+      +-----+-----+-----+-----+-----+-----+-----+
+      |     |     |UP   |     |     |     |F7   |
+      +-----+-----+-----+-----+-----+-----+-----+
+      |CAPS |LEFT |DOWN |RIGHT|     |     |F8   |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|F9   |     |     |     |F12  |F11  |F10  |F9   |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|LGUI |     |     |     |L_2  |     |     |
++-----+-----+-----+     +-----+-----+-----+
+```
+
 ## Bill of Materials
 
 ### PCB
