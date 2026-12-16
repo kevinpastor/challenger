@@ -1,0 +1,30 @@
+// OLED display support for Challenger, as an add-on shield selected after the base
+// challenger shield (e.g. -DSHIELD="challenger challenger_oled"). It re-enables the
+// I2C bus that the base shield leaves disabled for the nice!view (SPI), and adds the
+// SSD1306 OLED node. The two displays are mutually exclusive because SPI0/SPIM0 and
+// TWI0/TWIM0 share the same nRF peripheral instance.
+
+/ {
+    chosen {
+        zephyr,display = &oled;
+    };
+};
+
+&pro_micro_i2c {
+    status = "okay";
+
+    oled: oled@3c {
+        compatible = "solomon,ssd1306fb";
+        reg = <0x3c>;
+        width = <128>;
+        height = <32>;
+        segment-offset = <0>;
+        page-offset = <0>;
+        display-offset = <0>;
+        multiplex-ratio = <31>;
+        prechargep = <0x22>;
+        segment-remap;
+        com-invdir;
+        status = "okay";
+    };
+};
