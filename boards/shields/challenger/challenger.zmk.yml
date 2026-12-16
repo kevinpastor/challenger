@@ -1,0 +1,8 @@
+file_format: "1"
+id: challenger
+name: Challenger
+type: shield
+url: https://github.com/kevinpastor/challenger
+exposes: [nice_view_header]
+features:
+  - display
