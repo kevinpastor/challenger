@@ -11,7 +11,7 @@ A 35-key gaming keypad powered by ZMK.
 
 ## Layout
 
-Three layers, switched by holding a thumb key: `L_1` (right thumb key) for the mirrored right-hand side of QWERTY, `L_2` (left thumb key) for the function row, arrows and system keys. Blank cells on L1/L2 are transparent and fall through to the layer below; the blank pinky key on L0 is intentionally unbound. `PER` is the Period key. On the bottom row, the gap (4th square) and the trailing empty space have no bottom border, and the trailing space has no right border.
+Three layers, switched by holding a thumb key: `L_1` (right thumb key) for the mirrored right-hand side of QWERTY, `L_2` (left thumb key) for the function row, arrows and system keys. Blank cells on L1/L2 are transparent and fall through to the layer below; the blank pinky key on L0 is intentionally unbound. `PER` is the Period key. `UNLCK` on L2 (at the Esc position) is the ZMK Studio unlock binding. On the bottom row, the gap (4th square) and the trailing empty space have no bottom border, and the trailing space has no right border.
 
 ### L0 — Default
 
@@ -49,7 +49,7 @@ Three layers, switched by holding a thumb key: `L_1` (right thumb key) for the m
 
 ```
       +-----+-----+-----+-----+-----+-----+-----+
-      |     |F1   |F2   |F3   |F4   |F5   |F6   |
+      |UNLCK|F1   |F2   |F3   |F4   |F5   |F6   |
       +-----+-----+-----+-----+-----+-----+-----+
       |     |     |UP   |     |     |     |F7   |
       +-----+-----+-----+-----+-----+-----+-----+

@@ -24,7 +24,7 @@
         // reached by holding the L_1 thumb key. Grave sits where Esc
         // is on L0, mirroring Fn+Esc on a 60% board. Unbound positions
         // are transparent and fall through to L0.
-        l1_alpha {
+        l1 {
             bindings = <
                             &kp GRAVE   &trans      &trans      &trans      &trans      &trans      &trans
                             &kp LBKT    &kp P       &kp O       &kp I       &kp U       &kp Y       &kp EQUAL
@@ -35,12 +35,13 @@
         };
 
         // L2: function row, arrows and system keys, reached by holding
-        // the L_2 thumb key. Unbound positions are transparent and fall
-        // through to L0. F9 appears twice: bottom-left (fixed) and on
-        // the diagonal, continuing the F6-F7-F8-F9 diagonal sequence.
+        // the L_2 thumb key. The Esc position is the ZMK Studio unlock
+        // binding. Unbound positions are transparent and fall through
+        // to L0. F9 appears twice: bottom-left (fixed) and on the
+        // diagonal, continuing the F6-F7-F8-F9 diagonal sequence.
         l2 {
             bindings = <
-                            &trans      &kp F1      &kp F2      &kp F3      &kp F4      &kp F5      &kp F6
+                            &studio_unlock &kp F1   &kp F2      &kp F3      &kp F4      &kp F5      &kp F6
                             &trans      &trans      &kp UP      &trans      &trans      &trans      &kp F7
                             &kp CAPS    &kp LEFT    &kp DOWN    &kp RIGHT   &trans      &trans      &kp F8
                 &kp F9      &trans      &trans      &trans      &kp F12     &kp F11     &kp F10     &kp F9
