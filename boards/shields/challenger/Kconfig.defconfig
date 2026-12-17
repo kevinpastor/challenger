@@ -30,7 +30,5 @@ if SHIELD_CHALLENGER
 
     endif # LVGL
 
-    config CHALLENGER_HAS_NICE_VIEW_SHIELD
-        def_bool $(shields_list_contains,nice_view)
 
 endif # SHIELD_CHALLENGER

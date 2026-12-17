@@ -43,13 +43,15 @@
 
     chosen {
         zmk,physical-layout = &physical_layout0;
-        zephyr,display = &oled;
+        // No zephyr,display here: it is set by the display shield in use
+        // (nice_view sets it to &nice_view, challenger_oled to &oled).
     };
 };
 
-#ifdef CONFIG_CHALLENGER_HAS_NICE_VIEW_SHIELD
 // Taken from the nice_view_adapter shield, with the only change being the CS GPIO pin, changed from 1 to 0 to match the
-// Challenger shield's wiring.
+// Challenger shield's wiring. The nice_view_spi label is defined unconditionally (like in the adapter shield): the
+// upstream nice_view shield overlay references it whenever that shield is selected, and it is inert otherwise because
+// spi0 stays disabled unless the nice_view overlay sets its status to okay.
 &pinctrl {
     spi0_default: spi0_default {
         group1 {
@@ -76,26 +78,10 @@ nice_view_spi: &spi0 {
     cs-gpios = <&pro_micro 0 GPIO_ACTIVE_HIGH>;
 };
 
+// SPI0/SPIM0 and TWI0/TWIM0 share the same nRF peripheral instance, so only one of them can be enabled at a time.
+// The base Challenger shield leaves the bus free for the nice!view (SPI); the challenger_oled shield re-enables I2C
+// and adds the OLED node on top of this overlay. Kconfig symbols cannot be used for this choice: devicetree files are
+// preprocessed without autoconf.h, so CONFIG_* macros are never defined there.
 &pro_micro_i2c {
     status = "disabled";
 };
-#else
-&pro_micro_i2c {
-    status = "okay";
-
-    oled: oled@3c {
-        compatible = "solomon,ssd1306fb";
-        reg = <0x3c>;
-        width = <128>;
-        height = <32>;
-        segment-offset = <0>;
-        page-offset = <0>;
-        display-offset = <0>;
-        multiplex-ratio = <31>;
-        prechargep = <0x22>;
-        segment-remap;
-        com-invdir;
-        status = "okay";
-    };
-};
-#endif
