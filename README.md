@@ -11,9 +11,9 @@ A 35-key gaming keypad powered by ZMK.
 
 ## Layout
 
-Three layers, switched by holding a thumb key: `L_1` (right thumb key) for the mirrored right-hand side of QWERTY, `L_2` (left thumb key) for the function row, arrows and system keys. Blank cells on L1/L2 are transparent and fall through to the layer below; the blank pinky key on L0 is intentionally unbound. `PER` is the Period key. `UNLCK` on L2 (at the Esc position) is the ZMK Studio unlock binding. On the bottom row, the gap (4th square) and the trailing empty space have no bottom border, and the trailing space has no right border.
+Three layers, switched by holding a thumb key: `L_2` (right thumb key) for the mirrored right-hand side of QWERTY, `L_3` (left thumb key) for the function row, arrows and system keys. Blank cells on the second and thrid layers are transparent and fall through to the layer below; the blank pinky key on the base layer is intentionally unbound. `PER` is the Period key. `UNLCK` on the third layer (at the Esc position) is the ZMK Studio unlock binding.
 
-### L0 — Default
+### Base Layer
 
 ```
       +-----+-----+-----+-----+-----+-----+-----+
@@ -25,11 +25,12 @@ Three layers, switched by holding a thumb key: `L_1` (right thumb key) for the m
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |ENTER|SHIFT|Z    |X    |C    |V    |B    |9    |
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|BSPC |CTRL |ALT  |     |L_2  |L_1  |SPACE|
-+-----+-----+-----+     +-----+-----+-----+
+|BSPC |CTRL |ALT  |    +-----+ +-----+ +-----+
++-----+-----+-----+    |L_3  | |L_2  | |SPACE|
+                       +-----+ +-----+ +-----+
 ```
 
-### L1 — Alpha (hold thumb `L_1`)
+### Second Layer
 
 ```
       +-----+-----+-----+-----+-----+-----+-----+
@@ -41,11 +42,12 @@ Three layers, switched by holding a thumb key: `L_1` (right thumb key) for the m
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |'    |\    |SLASH|PER  |COMMA|M    |N    |0    |
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|DEL  |     |     |     |     |L_1  |     |
-+-----+-----+-----+     +-----+-----+-----+
+|DEL  |     |     |    +-----+ +-----+ +-----+
++-----+-----+-----+    |     | |L_2  | |     |
+                       +-----+ +-----+ +-----+
 ```
 
-### L2 — Function/arrows (hold thumb `L_2`)
+### Third Layer
 
 ```
       +-----+-----+-----+-----+-----+-----+-----+
@@ -57,8 +59,9 @@ Three layers, switched by holding a thumb key: `L_1` (right thumb key) for the m
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |F9   |     |     |     |F12  |F11  |F10  |F9   |
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|LGUI |     |     |     |L_2  |     |     |
-+-----+-----+-----+     +-----+-----+-----+
+|LGUI |     |     |    +-----+ +-----+ +-----+
++-----+-----+-----+    |L_3  | |     | |     |
+                       +-----+ +-----+ +-----+
 ```
 
 ## Bill of Materials
