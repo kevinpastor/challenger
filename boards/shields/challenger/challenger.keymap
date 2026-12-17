@@ -5,47 +5,33 @@
     keymap {
         compatible = "zmk,keymap";
 
-        // L0: default (gaming) layer.
-        // The L_2 and L_1 thumb keys are momentary layer switches:
-        //   L_2 (left thumb key)  -> L2
-        //   L_1 (right thumb key) -> L1
-        // The pinky key above Tab is intentionally unbound (&none).
         default_layer {
             bindings = <
-                            &kp ESC     &kp N1      &kp N2      &kp N3      &kp N4      &kp N5      &kp N6
-                            &none       &kp Q       &kp W       &kp E       &kp R       &kp T       &kp N7
-                            &kp TAB     &kp A       &kp S       &kp D       &kp F       &kp G       &kp N8
-                &kp ENTER   &kp LSHFT   &kp Z       &kp X       &kp C       &kp V       &kp B       &kp N9
-                &kp BSPC    &kp LCTRL   &kp LALT                &mo 2       &mo 1       &kp SPACE
+                           &kp ESC    &kp N1     &kp N2     &kp N3     &kp N4     &kp N5     &kp N6
+                           &none      &kp Q      &kp W      &kp E      &kp R      &kp T      &kp N7
+                           &kp TAB    &kp A      &kp S      &kp D      &kp F      &kp G      &kp N8
+                &kp ENTER  &kp LSHFT  &kp Z      &kp X      &kp C      &kp V      &kp B      &kp N9
+                &kp BSPC   &kp LCTRL  &kp LALT              &mo 2      &mo 1      &kp SPACE
             >;
         };
 
-        // L1: right-hand side of a standard QWERTY layout (mirrored),
-        // reached by holding the L_1 thumb key. Grave sits where Esc
-        // is on L0, mirroring Fn+Esc on a 60% board. Unbound positions
-        // are transparent and fall through to L0.
-        l1 {
-            bindings = <
-                            &kp GRAVE   &trans      &trans      &trans      &trans      &trans      &trans
-                            &kp LBKT    &kp P       &kp O       &kp I       &kp U       &kp Y       &kp EQUAL
-                            &kp RBKT    &kp SEMI    &kp L       &kp K       &kp J       &kp H       &kp MINUS
-                &kp APOSTROPHE &kp BACKSLASH &kp SLASH   &kp PERIOD  &kp COMMA   &kp M       &kp N       &kp N0
-                &kp DEL     &trans      &trans                  &trans      &trans      &trans
-            >;
-        };
-
-        // L2: function row, arrows and system keys, reached by holding
-        // the L_2 thumb key. The Esc position is the ZMK Studio unlock
-        // binding. Unbound positions are transparent and fall through
-        // to L0. F9 appears twice: bottom-left (fixed) and on the
-        // diagonal, continuing the F6-F7-F8-F9 diagonal sequence.
         l2 {
             bindings = <
-                            &studio_unlock &kp F1   &kp F2      &kp F3      &kp F4      &kp F5      &kp F6
-                            &trans      &trans      &kp UP      &trans      &trans      &trans      &kp F7
-                            &kp CAPS    &kp LEFT    &kp DOWN    &kp RIGHT   &trans      &trans      &kp F8
-                &kp F9      &trans      &trans      &trans      &kp F12     &kp F11     &kp F10     &kp F9
-                &kp LGUI    &trans      &trans                  &trans      &trans      &trans
+                           &kp GRAVE  &trans     &trans     &trans     &trans     &trans     &trans
+                           &kp LBKT   &kp P      &kp O      &kp I      &kp U      &kp Y      &kp EQUAL
+                           &kp RBKT   &kp SEMI   &kp L      &kp K      &kp J      &kp H      &kp MINUS
+                &kp APOS   &kp BSLH   &kp SLASH  &kp PERIOD &kp COMMA  &kp M      &kp N      &kp N0
+                &kp DEL    &trans     &trans                &trans     &trans     &trans
+            >;
+        };
+
+        l3 {
+            bindings = <
+                           &studio_unlock &kp F1 &kp F2     &kp F3     &kp F4     &kp F5     &kp F6
+                           &trans     &trans     &kp UP     &trans     &trans     &trans     &kp F7
+                           &kp CAPS   &kp LEFT   &kp DOWN   &kp RIGHT  &trans     &trans     &kp F8
+                &kp F9     &trans     &trans     &trans     &kp F12    &kp F11    &kp F10    &kp F9
+                &kp LGUI   &trans     &trans                &trans     &trans     &trans
             >;
         };
     };
