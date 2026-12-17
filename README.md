@@ -6,7 +6,7 @@ A 35-key gaming keypad powered by ZMK.
 
 - 35 MX-compatible keys
 - Wireless (nice!nano)
-- nice!view display
+- nice!view display, running the [nice!view Elemental](https://github.com/kevinpastor/nice-view-elemental) module
 - Hotswap sockets
 
 ## Layout
