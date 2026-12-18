@@ -5,8 +5,8 @@
     keymap {
         compatible = "zmk,keymap";
 
-        default_layer {
-            display-name = "base";
+        base_layer {
+            display-name = "Base";
             bindings = <
                            &kp ESC    &kp N1     &kp N2     &kp N3     &kp N4     &kp N5     &kp N6
                            &none      &kp Q      &kp W      &kp E      &kp R      &kp T      &kp N7
@@ -16,8 +16,8 @@
             >;
         };
 
-        l2 {
-            display-name = "l2";
+        second_layer {
+            display-name = "Second";
             bindings = <
                            &kp GRAVE  &trans     &trans     &trans     &trans     &trans     &trans
                            &kp LBKT   &kp P      &kp O      &kp I      &kp U      &kp Y      &kp EQUAL
@@ -27,8 +27,8 @@
             >;
         };
 
-        l3 {
-            display-name = "l3";
+        third_layer {
+            display-name = "Third";
             bindings = <
                            &studio_unlock &kp F1 &kp F2     &kp F3     &kp F4     &kp F5     &kp F6
                            &trans     &trans     &kp UP     &trans     &trans     &trans     &kp F7
