@@ -41,3 +41,12 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# ZMK build output (local west builds)
+/.west/
+/build/
+/modules/
+/zmk/
+/bootloader/
+/tools/
+*.uf2
