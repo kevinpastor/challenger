@@ -11,7 +11,7 @@ A 35-key gaming keypad powered by ZMK.
 
 ## Layout
 
-Three layers, switched by holding a thumb key: the second layer accessed with the right thumb key identified as `L_2` for the mirrored right-hand side of QWERTY, and the third layer accessed with the left thumb key identified as `L_3` for the function row, arrows and system keys. Blank cells on the second and thrid layers are transparent and fall through to the layer below; the blank pinky key on the base layer is intentionally unbound. `PER` is the Period key. `UNLCK` on the third layer (at the Esc position) is the ZMK Studio unlock binding.
+Three layers, switched by holding a thumb key: the second layer accessed with the right thumb key identified as `L_2` for the mirrored right-hand side of QWERTY, and the third layer accessed with the left thumb key identified as `L_3` for the function row, arrows and system keys. Blank cells on the second and third layers are transparent and fall through to the layer below; the blank pinky key on the base layer is intentionally unbound. `PER` is the Period key. `UNLCK` on the third layer (at the Esc position) is the ZMK Studio unlock binding.
 
 ### Base Layer
 
@@ -101,6 +101,8 @@ M2 x 4 mm screws might be able to be used instead of the M2 x 5 mm screws.
 
 > The display cover has not been designed yet. Some parts listed are for future reference.
 
+Alternatively, a 128×32 SSD1306 OLED module (I2C, address `0x3c`) fits the same 5-pin socket: connect SDA, SCL, VCC and GND to the socket's MOSI, SCK, VCC and GND pads, leaving CS empty, and build with the `challenger_oled` shield instead of `nice_view_elemental`. The two displays are mutually exclusive because they share the same MCU pins.
+
 | Qty | Part | Description |
 |-----|------|-------------|
 | 1 | [nice!view](https://nicekeyboards.com/nice-view) | Display |
@@ -111,7 +113,7 @@ M2 x 4 mm screws might be able to be used instead of the M2 x 5 mm screws.
 
 ## Build
 
-See the [build guide](docs/index.md) for step-by-step assembly instructions.
+See the [build guide](https://kebskeebs.com/docs/) for step-by-step assembly instructions.
 
 ## Firmware
 
