@@ -1,0 +1,2 @@
+# Challenger OLED add-on shield. The SSD1306/I2C defaults come from the base
+# challenger shield's Kconfig.defconfig (under SHIELD_CHALLENGER + ZMK_DISPLAY).

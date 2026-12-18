@@ -1,0 +1,2 @@
+config SHIELD_CHALLENGER_OLED
+    def_bool $(shields_list_contains,challenger_oled)

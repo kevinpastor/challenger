@@ -1,0 +1,8 @@
+file_format: "1"
+id: challenger_oled
+name: Challenger OLED display
+type: shield
+url: https://github.com/kevinpastor/challenger
+requires: [i2c_oled]
+features:
+  - display
