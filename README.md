@@ -6,12 +6,12 @@ A 35-key gaming keypad powered by ZMK.
 
 - 35 MX-compatible keys
 - Wireless (nice!nano)
-- nice!view display
+- nice!view display, running the [nice!view Elemental](https://github.com/kevinpastor/nice-view-elemental) module
 - Hotswap sockets
 
 ## Layout
 
-Three layers, switched by holding a thumb key: `L_2` (right thumb key) for the mirrored right-hand side of QWERTY, `L_3` (left thumb key) for the function row, arrows and system keys. Blank cells on the second and thrid layers are transparent and fall through to the layer below; the blank pinky key on the base layer is intentionally unbound. `PER` is the Period key. `UNLCK` on the third layer (at the Esc position) is the ZMK Studio unlock binding.
+Three layers, switched by holding a thumb key: the second layer accessed with the right thumb key identified as `L_2` for the mirrored right-hand side of QWERTY, and the third layer accessed with the left thumb key identified as `L_3` for the function row, arrows and system keys. Blank cells on the second and thrid layers are transparent and fall through to the layer below; the blank pinky key on the base layer is intentionally unbound. `PER` is the Period key. `UNLCK` on the third layer (at the Esc position) is the ZMK Studio unlock binding.
 
 ### Base Layer
 
